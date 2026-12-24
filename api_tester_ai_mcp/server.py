@@ -2,7 +2,7 @@
 API Tester AI MCP Server — API testing and validation tools."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json
 import time
